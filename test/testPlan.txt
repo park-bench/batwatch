@@ -106,6 +106,9 @@
 * systemd considers the service stopped on unexpected termination.
 * Program doesn't crash when battery is not plugged in at startup.
 * Program doesn't crash when battery is plugged in at startup.
+* At startup, one info message shows the battery count and overall charge state.
+  * With no batteries, the initial state reads "0 batteries".
+  * With a fully charged battery and a charging UPS, it reads "2 batteries Charging".
 * Unexpected exception does not kill the daemon.
 F Still running e-mail:
   F Sent at the appropriate delay.
