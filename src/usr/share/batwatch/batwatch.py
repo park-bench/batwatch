@@ -121,6 +121,7 @@ class BatWatch():
         and queue a status e-mail if any of those batteries' state changes.
         """
         self.logger.info("Monitoring the system's power state.")
+        self.logger.info('Initial battery state is %s.', self.prior_status)
 
         self._report_initial_state_deviations()
 
